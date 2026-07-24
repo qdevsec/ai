@@ -40,3 +40,6 @@ Rag Process
 - configure document specific questions on lines `171` and `174`
 - Can add more questions and pass to `query_rag(rag_chain, query_question_#)`
 - May need to increase `context_window`, currently set to ~8g ram
+
+## Run
+- `.venv/bin/python /ai/local_ai_rag/rag_local.py`
